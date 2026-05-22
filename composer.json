@@ -1,0 +1,11 @@
+{
+  "name": "mss/japan-cv-app",
+  "description": "PHP frontend and backend runner for Japan CV XLSX app",
+  "type": "project",
+  "license": "proprietary",
+  "scripts": {
+    "install:all": "composer install --working-dir backend",
+    "dev": "php scripts/dev.php",
+    "start": "php scripts/dev.php"
+  }
+}
